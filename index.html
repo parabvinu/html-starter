@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="mr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Vinayak &amp; Sushila | Lagna Patrika</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff1c2'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23b3141d' stroke='%23c08a2e' stroke-width='3'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Georgia,serif' font-size='17' font-weight='bold' fill='%23ffe9a8'%3EV%26amp;S%3C/text%3E%3C/svg%3E">
+<title>विनायक व सुशीला | लग्नपत्रिका</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff1c2'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23b3141d' stroke='%23c08a2e' stroke-width='3'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Georgia,serif' font-size='17' font-weight='bold' fill='%23ffe9a8'%3E%E0%A4%B5%E0%A4%BF%C2%B7%E0%A4%B8%E0%A5%81%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&family=Noto+Serif+Devanagari:wght@500;700&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;700&family=Tiro+Devanagari+Marathi:ital@0;1&family=Yatra+One&display=swap">
 <style>
   /* Konkani–Maharashtrian wedding: light yellow ground, red ink, gold accents,
      marigold & mango-leaf toran, banana plants, coconut palms and the Konkan shore.
@@ -26,9 +26,9 @@
     --line: rgba(179, 20, 29, 0.18);
     --card: rgba(255, 252, 238, 0.92);
     --gw: 30px;
-    --f-head: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-    --f-script: "Pinyon Script", "Snell Roundhand", "Brush Script MT", cursive;
-    --f-body: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --f-head: "Tiro Devanagari Marathi", "Noto Serif Devanagari", "Mangal", serif;
+    --f-script: "Yatra One", "Tiro Devanagari Marathi", "Mangal", serif;
+    --f-body: "Noto Sans Devanagari", "Mangal", "Kohinoor Devanagari", system-ui, sans-serif;
     --f-dev: "Noto Serif Devanagari", "Mangal", serif;
   }
   @media (min-width: 720px) { :root { --gw: 46px; } }
@@ -352,6 +352,24 @@
     100% { transform: translate3d(var(--drift), 110vh, 0) rotate(var(--spin)); opacity: 0; }
   }
   @media (prefers-reduced-motion: reduce) { .petal-sky { display: none; } }
+
+  /* ---------- Devanagari tuning: no tracking or caps (they break conjuncts), roomier line height ---------- */
+  .eyebrow, .tile span, .fam-card .role, .chips li, .sc-date span, .p-date, .btn, footer .tag,
+  label, legend, .sc-time, .ev .when, .names .weds, .title-icon-text { letter-spacing: 0 !important; text-transform: none !important; }
+  .eyebrow { font-size: 15px; }
+  .tile span { font-size: 13px; }
+  .fam-card .role { font-size: 15px; }
+  .chips li { font-size: 13px; }
+  .btn { font-size: 15px; }
+  .sc-date span { font-size: 0.3em; padding-left: 0; }
+  .p-date { font-size: 16px; }
+  .names { line-height: 1.3; font-size: clamp(3rem, 14vw, 5.6rem); }
+  .names .weds { font-style: normal; }
+  .p-names { font-size: clamp(1.9rem, 8vw, 2.4rem); line-height: 1.45; }
+  .p-names span, .getting, .intro-sub, .intro-hint, .p-sub, .sc-day, .sc-hint, .fam-card .of, .bless, footer .until { font-style: normal; }
+  .fam-card .nm { font-size: 2.4rem; line-height: 1.4; }
+  footer .fn { line-height: 1.4; }
+  h2 { line-height: 1.3; }
 </style>
 </head>
 <body>
@@ -470,10 +488,10 @@
 <div class="garland r" aria-hidden="true"></div>
 
 <!-- lakhota intro -->
-<div class="intro" id="intro" role="dialog" aria-label="Wedding invitation scroll. Untie the seal to open.">
+<div class="intro" id="intro" role="dialog" aria-label="लग्नपत्रिका. उघडण्यासाठी मुद्रेवर  क्लिक करा .">
   <div class="toran" aria-hidden="true"></div>
   <p class="intro-top" lang="mr">॥ लग्नपत्रिका ॥</p>
-  <p class="intro-sub">A royal invitation awaits you</p>
+  <p class="intro-sub">आपणासाठी एक शाही निमंत्रण</p>
   <div class="lakhota" id="lakhota">
     <div class="roll top"><span class="knob l"></span><span class="rod"></span><span class="knob r"></span></div>
     <div class="paper" id="paper">
@@ -481,22 +499,22 @@
         <div>
           <p class="p-shri" lang="mr">॥ श्री गणेशाय नमः ॥</p>
           <p class="p-title" lang="mr">शुभविवाह</p>
-          <p class="p-sub">Together with their families</p>
-          <p class="p-names">Vinayak <span>&amp;</span> Sushila</p>
-          <p class="p-sub">request the honour of your presence</p>
+          <p class="p-sub">उभय कुटुंबियांच्या वतीने</p>
+          <p class="p-names">विनायक <span>व</span> सुशीला</p>
+          <p class="p-sub">यांच्या शुभविवाहास आपली उपस्थिती प्रार्थनीय आहे</p>
           <p class="p-rule"></p>
-          <p class="p-date">10 · 02 · 2027</p>
-          <p class="p-sub">Bhandup, Mumbai</p>
+          <p class="p-date">१० · ०२ · २०२७</p>
+          <p class="p-sub">भांडुप, मुंबई</p>
           <p class="p-mr" lang="mr">सस्नेह निमंत्रण</p>
         </div>
       </div>
     </div>
     <div class="roll bottom"><span class="knob l"></span><span class="rod"></span><span class="knob r"></span></div>
     <div class="ribbon" aria-hidden="true"></div>
-    <button type="button" class="seal" id="seal" aria-label="Untie the seal and unroll the invitation">V&amp;S</button>
+    <button type="button" class="seal" id="seal" aria-label="मुद्रा सोडवा आणि पत्रिका उघडा">वि·सु</button>
   </div>
-  <p class="intro-hint" id="introHint">Tap the seal to unroll the patrika</p>
-  <button type="button" class="btn btn-primary enter" id="enterBtn" hidden>Enter the celebration</button>
+  <p class="intro-hint" id="introHint">पत्रिका उघडण्यासाठी मुद्रेवर स्पर्श करा</p>
+  <button type="button" class="btn btn-primary enter" id="enterBtn" hidden>सोहळ्यात प्रवेश करा</button>
 </div>
 
 <main>
@@ -506,10 +524,10 @@
     <div class="in">
       <p class="ganesh" lang="mr">॥ श्री गणेशाय नमः ॥</p>
       <div class="title-mark" aria-hidden="true"><svg><use href="#kalash"/></svg></div>
-      <p class="eyebrow">The wedding of</p>
-      <h1 class="names"><span>Vinayak</span><span class="weds">weds</span><span>Sushila</span></h1>
-      <p class="getting">We are getting married, and we'd love you there.</p>
-      <a class="btn btn-primary" href="#reveal">Scratch to reveal the date</a>
+      <p class="eyebrow">शुभविवाह</p>
+      <h1 class="names"><span>विनायक</span><span class="weds">व</span><span>सुशीला</span></h1>
+      <p class="getting">आमचा विवाह ठरला आहे, आपण अवश्य यावे.</p>
+      <a class="btn btn-primary" href="#reveal">तारीख पाहण्यासाठी कार्ड स्क्रॅच करा</a>
     </div>
     <div class="scene" aria-hidden="true">
       <div class="sun"></div>
@@ -525,123 +543,123 @@
   <!-- scratch card -->
   <section class="sec wash-b" id="reveal">
     <div class="in">
-      <p class="eyebrow">Save the date</p>
+      <p class="eyebrow">तारीख लक्षात ठेवा</p>
       <div class="title-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#mg"/></svg></div>
-      <h2>Scratch to reveal</h2>
+      <h2>घासा आणि पाहा</h2>
       <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
       <div class="scratch-wrap frame" id="scratchWrap">
         <div class="scratch" id="scratch">
           <div class="scratch-inner">
-            <p class="sc-label" lang="mr">शुभ मुहूर्त · Vivah Muhurat</p>
-            <p class="sc-day">Wednesday</p>
-            <p class="sc-date">10<span>FEBRUARY</span>2027</p>
-            <p class="sc-time">12:45 PM</p>
+            <p class="sc-label">शुभ विवाह मुहूर्त</p>
+            <p class="sc-day">बुधवार</p>
+            <p class="sc-date">१०<span>फेब्रुवारी</span>२०२७</p>
+            <p class="sc-time">दुपारी १२:४५ वा.</p>
             <div class="sc-rule"></div>
-            <p class="sc-venue">Star Banquet</p>
-            <p class="sc-addr">Near Bhandup Police Station<br>Bhandup West, Mumbai</p>
+            <p class="sc-venue">स्टार बँक्वेट</p>
+            <p class="sc-addr">भांडुप पोलीस स्टेशनजवळ<br>भांडुप पश्चिम, मुंबई</p>
           </div>
           <canvas id="scratchCanvas" aria-hidden="true"></canvas>
         </div>
       </div>
-      <p class="sc-hint" id="scHint">Scratch the golden card with your finger or mouse</p>
+      <p class="sc-hint" id="scHint">सोनेरी कार्ड बोटाने किंवा माऊसने  स्क्रॅच करा </p>
       <div class="btn-row sc-actions" id="scActions" hidden>
-        <a class="btn btn-primary" data-map="vivah" target="_blank" rel="noopener">Get directions</a>
-        <a class="btn btn-ghost" data-cal="vivah" target="_blank" rel="noopener">Add to calendar</a>
+        <a class="btn btn-primary" data-map="vivah" target="_blank" rel="noopener">मार्ग पाहा</a>
+        <a class="btn btn-ghost" data-cal="vivah" target="_blank" rel="noopener">कॅलेंडरमध्ये जोडा</a>
       </div>
-      <button type="button" class="link-btn" id="scSkip">Reveal without scratching</button>
+      <button type="button" class="link-btn" id="scSkip">न स्क्रॅच करता पहा </button>
     </div>
   </section>
 
   <!-- countdown -->
   <section class="sec wash-c">
     <div class="in">
-      <p class="eyebrow">Counting down to the Vivah</p>
+      <p class="eyebrow">विवाहाची उलटगणती</p>
       <div class="title-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#diya"/></svg></div>
-      <h2>Almost time</h2>
+      <h2>शुभ घटिका जवळ आली</h2>
       <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
-      <div class="count" role="timer" aria-label="Time left until the wedding">
-        <div class="tile frame"><b id="cd-d">00</b><span>Days</span></div>
-        <div class="tile frame"><b id="cd-h">00</b><span>Hours</span></div>
-        <div class="tile frame"><b id="cd-m">00</b><span>Minutes</span></div>
-        <div class="tile frame"><b id="cd-s">00</b><span>Seconds</span></div>
+      <div class="count" role="timer" aria-label="विवाहासाठी उरलेला वेळ">
+        <div class="tile frame"><b id="cd-d">००</b><span>दिवस</span></div>
+        <div class="tile frame"><b id="cd-h">००</b><span>तास</span></div>
+        <div class="tile frame"><b id="cd-m">००</b><span>मिनिटे</span></div>
+        <div class="tile frame"><b id="cd-s">००</b><span>सेकंद</span></div>
       </div>
-      <p class="count-note" id="cd-note">Vivah Muhurat · 10th February 2027, 12:45 PM</p>
-      <a class="btn btn-ghost" data-cal="vivah" target="_blank" rel="noopener">Add to Google Calendar</a>
+      <p class="count-note" id="cd-note">विवाह मुहूर्त · १० फेब्रुवारी २०२७, दुपारी १२:४५ वा.</p>
+      <a class="btn btn-ghost" data-cal="vivah" target="_blank" rel="noopener">गूगल कॅलेंडरमध्ये जोडा</a>
     </div>
   </section>
 
   <!-- families -->
   <section class="sec wash-a">
     <div class="in">
-      <p class="eyebrow">Two families, one celebration</p>
+      <p class="eyebrow">दोन कुटुंबे, एक सोहळा</p>
       <div class="title-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#mgy"/></svg></div>
-      <h2>Our Families</h2>
+      <h2>आमचे कुटुंबीय</h2>
       <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
       <div class="fam">
         <div class="fam-card frame">
-          <p class="role">The groom</p>
-          <p class="mrn" lang="mr">चि. विनायक</p>
-          <p class="nm">Vinayak</p>
-          <p class="of">son of</p>
-          <p class="par">Mr. Vijay Parab<br>&amp; Mrs. Vinodini Parab</p>
+          <p class="role">वर</p>
+          <p class="mrn">चि.</p>
+          <p class="nm">विनायक</p>
+          <p class="of">सुपुत्र</p>
+          <p class="par">श्री. विजय परब<br>व सौ. विनोदिनी परब</p>
         </div>
         <div class="fam-card frame">
-          <p class="role">The bride</p>
-          <p class="mrn" lang="mr">चि. सौ. कां. सुशीला</p>
-          <p class="nm">Sushila</p>
-          <p class="of">daughter of</p>
-          <p class="par">Mr. Anil Parab<br>&amp; Mrs. Ankita Parab</p>
+          <p class="role">वधू</p>
+          <p class="mrn">चि. सौ. कां.</p>
+          <p class="nm">सुशीला</p>
+          <p class="of">सुकन्या</p>
+          <p class="par">श्री. अनिल परब<br>व सौ. अंकिता परब</p>
         </div>
       </div>
-      <p class="bless">With the blessings of our elders, we invite you to share in the joy of our new beginning.</p>
+      <p class="bless">वडीलधाऱ्यांच्या आशीर्वादाने आमच्या नव्या आयुष्याची सुरुवात होत आहे. या आनंदात सहभागी होण्यासाठी आपणास सस्नेह निमंत्रण.</p>
     </div>
   </section>
 
   <!-- events -->
   <section class="sec wash-b">
     <div class="in">
-      <p class="eyebrow">Three celebrations, one family</p>
+      <p class="eyebrow">तीन सोहळे, एक परिवार</p>
       <div class="title-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#kalash"/></svg></div>
-      <h2>Schedule of Events</h2>
+      <h2>कार्यक्रमांची रूपरेषा</h2>
       <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
       <div class="events">
         <article class="ev frame">
           <div class="ev-ic"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#rings"/></svg></div>
           <div class="ev-body">
-            <h3>Engagement</h3>
-            <p class="when">Tuesday, 22nd December 2026</p>
-            <p class="time">5:00 PM onwards</p>
-            <p class="where">Geeta Hall<small>Near Bhandup Railway Station, Bhandup West, Mumbai</small></p>
+            <h3>साखरपुडा</h3>
+            <p class="when">मंगळवार, २२ डिसेंबर २०२६</p>
+            <p class="time">सायंकाळी ५:०० वाजल्यापासून</p>
+            <p class="where">गीता हॉल<small>भांडुप रेल्वे स्टेशनजवळ, भांडुप पश्चिम, मुंबई</small></p>
             <div class="btn-row">
-              <a class="btn btn-primary" data-map="engage" target="_blank" rel="noopener">Get directions</a>
-              <a class="btn btn-ghost" data-cal="engage" target="_blank" rel="noopener">Add to calendar</a>
+              <a class="btn btn-primary" data-map="engage" target="_blank" rel="noopener">मार्ग पाहा</a>
+              <a class="btn btn-ghost" data-cal="engage" target="_blank" rel="noopener">कॅलेंडरमध्ये नोंद करा </a>
             </div>
           </div>
         </article>
         <article class="ev frame">
           <div class="ev-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mg"/></svg></div>
           <div class="ev-body">
-            <h3>Haldi, Sangeet &amp; Mehendi</h3>
-            <p class="when">Tuesday, 9th February 2027</p>
-            <p class="time">7:00 PM onwards</p>
-            <p class="where">Dombivali West<small>Mumbai region</small></p>
-            <ul class="chips" aria-label="Included celebrations"><li>Haldi</li><li>Sangeet</li><li>Mehendi</li></ul>
+            <h3>हळद, संगीत व मेहंदी</h3>
+            <p class="when">मंगळवार, ९ फेब्रुवारी २०२७</p>
+            <p class="time">सायंकाळी ७:०० वाजल्यापासून</p>
+            <p class="where">डोंबिवली पश्चिम<small>मुंबई परिसर</small></p>
+            <ul class="chips" aria-label="समाविष्ट कार्यक्रम"><li>हळद</li><li>संगीत</li><li>मेहंदी</li></ul>
             <div class="btn-row">
-              <a class="btn btn-primary" data-map="haldi" target="_blank" rel="noopener">Get directions</a>
-              <a class="btn btn-ghost" data-cal="haldi" target="_blank" rel="noopener">Add to calendar</a>
+              <a class="btn btn-primary" data-map="haldi" target="_blank" rel="noopener">मार्ग पाहा</a>
+              <a class="btn btn-ghost" data-cal="haldi" target="_blank" rel="noopener">कॅलेंडरमध्ये  नोंद करा </a>
             </div>
           </div>
         </article>
         <article class="ev frame">
           <div class="ev-ic"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#diya"/></svg></div>
           <div class="ev-body">
-            <h3>Wedding · Vivah</h3>
-            <p class="when">Wednesday, 10th February 2027</p>
-            <p class="time">Vivah Muhurat 12:45 PM</p>
-            <p class="where">Star Banquet<small>Near Bhandup Police Station, Bhandup West, Mumbai</small></p>
+            <h3>विवाह सोहळा</h3>
+            <p class="when">बुधवार, १० फेब्रुवारी २०२७</p>
+            <p class="time">विवाह मुहूर्त दुपारी १२:४५ वा.</p>
+            <p class="where">स्टार बँक्वेट<small>भांडुप पोलीस स्टेशनजवळ, भांडुप पश्चिम, मुंबई</small></p>
             <div class="btn-row">
-              <a class="btn btn-primary" data-map="vivah" target="_blank" rel="noopener">Get directions</a>
-              <a class="btn btn-ghost" data-cal="vivah" target="_blank" rel="noopener">Add to calendar</a>
+              <a class="btn btn-primary" data-map="vivah" target="_blank" rel="noopener">मार्ग पाहा</a>
+              <a class="btn btn-ghost" data-cal="vivah" target="_blank" rel="noopener">कॅलेंडरमध्ये  नोंद करा </a>
             </div>
           </div>
         </article>
@@ -652,46 +670,46 @@
   <!-- RSVP -->
   <section class="sec wash-c">
     <div class="in">
-      <p class="eyebrow">Kindly let us know</p>
+      <p class="eyebrow">कृपया कळवावे</p>
       <div class="title-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#scrollIc"/></svg></div>
-      <h2>Will you join us?</h2>
+      <h2>आपण येणार ना?</h2>
       <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
       <form id="rsvpForm" class="frame" novalidate>
         <div class="field">
-          <label for="rsvpName">Your full name</label>
-          <input id="rsvpName" type="text" autocomplete="name" placeholder="Your name" maxlength="80">
+          <label for="rsvpName">आपले पूर्ण नाव</label>
+          <input id="rsvpName" type="text" autocomplete="name" placeholder="आपले नाव" maxlength="80">
           <p class="err" id="nameErr" role="alert"></p>
         </div>
         <fieldset>
-          <legend>Will you attend?</legend>
+          <legend>आपण उपस्थित राहणार का?</legend>
           <div class="seg">
-            <label><input type="radio" name="att" value="yes" checked><span>Joyfully accept</span></label>
-            <label><input type="radio" name="att" value="no"><span>Regretfully decline</span></label>
+            <label><input type="radio" name="att" value="yes" checked><span>आनंदाने येऊ</span></label>
+            <label><input type="radio" name="att" value="no"><span>क्षमस्व, येऊ शकत नाही</span></label>
           </div>
         </fieldset>
         <div id="detailBlock" style="display:flex;flex-direction:column;gap:22px">
           <div class="field">
-            <label id="guestLbl">Number of guests (including you)</label>
+            <label id="guestLbl">पाहुण्यांची संख्या (आपल्यासह)</label>
             <div class="step" role="group" aria-labelledby="guestLbl">
-              <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
-              <output id="gCount" aria-live="polite">2</output>
-              <button type="button" id="gPlus" aria-label="More guests">+</button>
+              <button type="button" id="gMinus" aria-label="पाहुणे कमी करा">−</button>
+              <output id="gCount" aria-live="polite">२</output>
+              <button type="button" id="gPlus" aria-label="पाहुणे वाढवा">+</button>
             </div>
           </div>
           <fieldset class="evopt">
-            <legend>Events you'll be joining</legend>
-            <label><input type="checkbox" name="ev" value="Engagement (22 Dec 2026)" checked><span>Engagement · 22 Dec 2026</span></label>
-            <label><input type="checkbox" name="ev" value="Haldi, Sangeet & Mehendi (9 Feb 2027)" checked><span>Haldi, Sangeet &amp; Mehendi · 9 Feb 2027</span></label>
-            <label><input type="checkbox" name="ev" value="Wedding / Vivah (10 Feb 2027)" checked><span>Wedding · 10 Feb 2027</span></label>
+            <legend>आपण कोणत्या कार्यक्रमांना येणार?</legend>
+            <label><input type="checkbox" name="ev" value="साखरपुडा (२२ डिसेंबर २०२६)" checked><span>साखरपुडा · २२ डिसेंबर २०२६</span></label>
+            <label><input type="checkbox" name="ev" value="हळद, संगीत व मेहंदी (९ फेब्रुवारी २०२७)" checked><span>हळद, संगीत व मेहंदी · ९ फेब्रुवारी २०२७</span></label>
+            <label><input type="checkbox" name="ev" value="विवाह सोहळा (१० फेब्रुवारी २०२७)" checked><span>विवाह सोहळा · १० फेब्रुवारी २०२७</span></label>
           </fieldset>
         </div>
         <div class="field">
-          <label>Your message</label>
+          <label>आपला संदेश</label>
           <p class="preview" id="msgPreview"></p>
         </div>
         <div class="form-actions">
-          <a class="btn btn-primary" id="waBtn" target="_blank" rel="noopener">Send RSVP on WhatsApp</a>
-          <button type="button" class="btn btn-ghost" id="copyBtn">Copy message</button>
+          <a class="btn btn-primary" id="waBtn" target="_blank" rel="noopener">व्हॉट्सॲपवर उत्तर पाठवा</a>
+          <button type="button" class="btn btn-ghost" id="copyBtn">संदेश कॉपी करा</button>
           <p class="note" id="copyNote" aria-live="polite"></p>
         </div>
       </form>
@@ -702,11 +720,11 @@
 <footer class="wash-a">
   <div class="toran" aria-hidden="true"></div>
   <div class="in">
-    <p class="until">With love and blessings</p>
-    <p class="fn">Vinayak &amp; Sushila</p>
+    <p class="until">प्रेम व आशीर्वादांसह</p>
+    <p class="fn">विनायक व सुशीला</p>
     <svg class="divider" style="margin:8px auto 14px" aria-hidden="true"><use href="#divider"/></svg>
-    <p class="tag">#VinayakWedsSushila</p>
-    <p class="fam-line">The Parab families · <span lang="mr">आपले नम्र</span></p>
+    <p class="tag">#विनायक सुशीला शुभविवाह</p>
+    <p class="fam-line">आपले नम्र · परब परिवार</p>
   </div>
   <div class="scene" aria-hidden="true">
     <svg class="beach"><use href="#beach"/></svg>
@@ -782,9 +800,9 @@
 
   /* ---------- event data (all times IST) ---------- */
   var EV = {
-    engage: { title: "Engagement of Vinayak & Sushila", at: [2026, 12, 22, 17, 0], hrs: 3, loc: "Geeta Hall, near Bhandup Railway Station, Bhandup West, Mumbai", q: "Geeta Hall near Bhandup Railway Station Bhandup West Mumbai", note: "Engagement ceremony, 5:00 PM onwards." },
-    haldi: { title: "Haldi, Sangeet & Mehendi - Vinayak & Sushila", at: [2027, 2, 9, 19, 0], hrs: 4, loc: "Dombivali West", q: "Dombivli West Maharashtra", note: "Haldi, Sangeet and Mehendi, 7:00 PM onwards." },
-    vivah: { title: "Wedding of Vinayak & Sushila", at: [2027, 2, 10, 12, 45], hrs: 3, loc: "Star Banquet, near Bhandup Police Station, Bhandup West, Mumbai", q: "Star Banquet near Bhandup Police Station Bhandup West Mumbai", note: "Vivah Muhurat at 12:45 PM." }
+    engage: { title: "विनायक व सुशीला यांचा साखरपुडा", at: [2026, 12, 22, 17, 0], hrs: 3, loc: "गीता हॉल, भांडुप रेल्वे स्टेशनजवळ, भांडुप पश्चिम, मुंबई", q: "Geeta Hall near Bhandup Railway Station Bhandup West Mumbai", note: "साखरपुडा, सायंकाळी ५:०० वाजल्यापासून." },
+    haldi: { title: "हळद, संगीत व मेहंदी - विनायक व सुशीला", at: [2027, 2, 9, 19, 0], hrs: 4, loc: "डोंबिवली पश्चिम", q: "Dombivli West Maharashtra", note: "हळद, संगीत व मेहंदी, सायंकाळी ७:०० वाजल्यापासून." },
+    vivah: { title: "विनायक व सुशीला यांचा शुभविवाह", at: [2027, 2, 10, 12, 45], hrs: 3, loc: "स्टार बँक्वेट, भांडुप पोलीस स्टेशनजवळ, भांडुप पश्चिम, मुंबई", q: "Star Banquet near Bhandup Police Station Bhandup West Mumbai", note: "विवाह मुहूर्त दुपारी १२:४५ वा." }
   };
   function utc(a) { return new Date(Date.UTC(a[0], a[1] - 1, a[2], a[3], a[4]) - 330 * 60000); }
   function stamp(d) { return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
@@ -808,7 +826,7 @@
     lak.classList.add("untie");
     setTimeout(function () { paper.style.height = paperIn.offsetHeight + "px"; }, reduce ? 0 : 450);
     setTimeout(function () {
-      hint.textContent = "Read the patrika, then step inside";
+      hint.textContent = "पत्रिका वाचा आणि आत या";
       enterBtn.hidden = false;
       try { enterBtn.focus({ preventScroll: true }); } catch (e) {}
     }, reduce ? 60 : 2000);
@@ -855,9 +873,9 @@
       ctx.strokeStyle = "rgba(255,246,210,0.8)"; ctx.lineWidth = 1; ctx.strokeRect(17, 17, w - 34, h - 34);
       [[12, 12], [w - 12, 12], [12, h - 12], [w - 12, h - 12]].forEach(function (p) { dot(p[0], p[1], 8, "#d9600a", "#fbc04f"); });
       ctx.fillStyle = "#7a0c12"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-      ctx.font = '600 30px "Pinyon Script", cursive'; ctx.fillText("Vinayak & Sushila", w / 2, h / 2 - 34);
-      ctx.font = '600 24px "Cormorant Garamond", Georgia, serif'; ctx.fillText("✦  Scratch here  ✦", w / 2, h / 2 + 6);
-      ctx.font = '500 12px "Jost", sans-serif'; ctx.fillText("D A T E   ·   T I M E   ·   V E N U E", w / 2, h / 2 + 36);
+      ctx.font = '400 30px "Yatra One", "Tiro Devanagari Marathi", serif'; ctx.fillText("विनायक व सुशीला", w / 2, h / 2 - 34);
+      ctx.font = '400 24px "Tiro Devanagari Marathi", "Noto Serif Devanagari", serif'; ctx.fillText("✦  येथे  स्क्रॅच  करा   ✦", w / 2, h / 2 + 8);
+      ctx.font = '500 15px "Noto Sans Devanagari", sans-serif'; ctx.fillText("तारीख  ·  वेळ  ·  स्थळ", w / 2, h / 2 + 42);
     }
     function pt(e) { var r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
     function erase(a, b) {
@@ -889,7 +907,7 @@
       if (done) return;
       done = true;
       card.classList.add("revealed");
-      $("scHint").textContent = "We can't wait to celebrate with you!";
+      $("scHint").textContent = "आपल्यासोबत हा आनंद साजरा करण्यास आम्ही उत्सुक आहोत!";
       $("scActions").hidden = false;
       $("scSkip").hidden = true;
       burst();
@@ -916,12 +934,13 @@
 
   /* ---------- countdown ---------- */
   var target = utc(EV.vivah.at).getTime();
-  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function mr(v) { return String(v).replace(/\d/g, function (d) { return "०१२३४५६७८९".charAt(+d); }); }
+  function pad(n) { return mr((n < 10 ? "0" : "") + n); }
   function tick() {
     var diff = target - Date.now();
     if (diff <= 0) {
-      ["d", "h", "m", "s"].forEach(function (k) { $("cd-" + k).textContent = "00"; });
-      $("cd-note").textContent = "The celebrations have begun. Thank you for being part of them.";
+      ["d", "h", "m", "s"].forEach(function (k) { $("cd-" + k).textContent = "००"; });
+      $("cd-note").textContent = "सोहळा सुरू झाला आहे. आपल्या उपस्थितीबद्दल मनःपूर्वक आभार.";
       return;
     }
     var s = Math.floor(diff / 1000);
@@ -939,17 +958,17 @@
     return Array.prototype.map.call(document.querySelectorAll('input[name="ev"]:checked'), function (i) { return i.value; });
   }
   function buildMessage() {
-    var name = $("rsvpName").value.trim() || "[your name]";
+    var name = $("rsvpName").value.trim() || "[आपले नाव]";
     if (!attending()) {
-      return "Namaskar! This is " + name + ". Thank you so much for the invitation to Vinayak & Sushila's wedding celebrations. I'm sorry, but I won't be able to attend. Wishing you both all the happiness.";
+      return "नमस्कार! मी " + name + ". विनायक व सुशीला यांच्या विवाह सोहळ्याच्या निमंत्रणाबद्दल मनःपूर्वक धन्यवाद. क्षमस्व, मी उपस्थित राहू शकणार नाही. आपणा दोघांना सुखी वैवाहिक जीवनासाठी हार्दिक शुभेच्छा!";
     }
     var evs = chosenEvents();
-    return "Namaskar! This is " + name + ". I will joyfully attend Vinayak & Sushila's wedding celebrations.\nGuests: " + guests +
-      "\nEvents: " + (evs.length ? evs.join(", ") : "all celebrations") + "\nLooking forward to celebrating with you!";
+    return "नमस्कार! मी " + name + ". विनायक व सुशीला यांच्या विवाह सोहळ्यास मी आनंदाने उपस्थित राहीन.\nपाहुणे: " + mr(guests) +
+      "\nकार्यक्रम: " + (evs.length ? evs.join(", ") : "सर्व कार्यक्रम") + "\nआपल्यासोबत आनंद साजरा करण्यास उत्सुक आहे!";
   }
   function refresh() {
     $("detailBlock").style.display = attending() ? "flex" : "none";
-    $("gCount").textContent = guests;
+    $("gCount").textContent = mr(guests);
     var msg = buildMessage();
     $("msgPreview").textContent = msg;
     $("waBtn").href = "https://wa.me/?text=" + enc(msg);
@@ -961,7 +980,7 @@
   $("rsvpForm").addEventListener("submit", function (e) { e.preventDefault(); });
   function needName() {
     if ($("rsvpName").value.trim()) return false;
-    $("nameErr").textContent = "Please enter your name so the family knows who is replying.";
+    $("nameErr").textContent = "कृपया आपले नाव लिहा, म्हणजे कुटुंबियांना कळेल की कोण उत्तर देत आहे.";
     $("rsvpName").focus();
     return true;
   }
@@ -972,9 +991,9 @@
     function fallback() {
       var r = document.createRange(); r.selectNodeContents($("msgPreview"));
       var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
-      note.textContent = "Message selected. Press copy on your device.";
+      note.textContent = "संदेश निवडला आहे. आपल्या फोनवर कॉपी दाबा.";
     }
-    try { navigator.clipboard.writeText(msg).then(function () { note.textContent = "Message copied."; }, fallback); }
+    try { navigator.clipboard.writeText(msg).then(function () { note.textContent = "संदेश कॉपी झाला."; }, fallback); }
     catch (err) { fallback(); }
   });
   refresh();
